@@ -68,7 +68,7 @@ The Frame Generator converts your frame strip images into fully usable frame vis
     ![Crop tool — adjustable crop area on left, live preview on right, Frame Type and Frame Shape selectors below](/images/frame/frame-crop-configure.png)
 
     **Crop tool controls:**
-    - Drag the crop handles to adjust the selection area
+    - Drag the crop handles to adjust the selection area (use **Crop** and **Rotate** for the right-side inner portion)
     - The **Preview panel** on the right updates live as you crop
     - Use the zoom controls ( + / − ) to get precise
 
@@ -95,8 +95,11 @@ The Frame Generator converts your frame strip images into fully usable frame vis
 
     Check the box under each corner image you want to keep, then click **Save**.
 
+    - The small images are used for the **icons on the storefront**.
+    - Generated images are automatically saved in **Content → Files** in Shopify.
+
     <Check>
-      Your 2D frame is now saved and available to assign to a Frame option value in your Artwork or Upload Component.
+      Your 2D frame is now saved in Content → Files and available to assign to a Frame option value in your Artwork or Upload Component.
     </Check>
 
   </Tab>
@@ -126,12 +129,12 @@ The Frame Generator converts your frame strip images into fully usable frame vis
 
     ### Step 2 — Upload the frame profile image
 
-    Expand **Step 1: Upload frame profile image** and click **Upload**. Select a clean 3D frame profile image — this defines the **shape and depth** of the frame moulding.
+    Expand **Step 1: Upload frame profile image** and click **Upload**. Select a clean 3D frame profile image — this defines the **shape and depth** of the frame moulding — then click **Generate 3D**.
 
     ![3D Frame Generator — Step 1 upload area with requirements: clean 3D frame profile image, HD preferred](/images/frame/frame-3d-landing.png)
 
     <Warning>
-      Use a clean profile image with no shadows, no background, and a clear moulding shape. A cluttered or low-quality profile image will produce a poor 3D render.
+      Use a clean, **transparent** profile image **without text**, no shadows, and no background. A cluttered or low-quality profile image will produce a poor 3D render.
     </Warning>
 
     Once uploaded successfully, **Step 1** will show a green tick ✅ confirming it is complete.
@@ -180,12 +183,38 @@ The Frame Generator converts your frame strip images into fully usable frame vis
 
 ## Using Generated Frames in Your Components
 
-Once a frame is generated and saved, here is how to assign it to your product:
+Once a frame is generated and saved, link it to your **Frames** option in **LIVEARf → Components**:
 
-1. Go to **LIVEARf → Components** and open your Artwork or Upload Component
-2. In the **Options Panel**, click on your **Frames** option
-3. For each frame option value, click the **edit icon** and select your generated frame image as the **Main image** and **Thumbnail**
-4. The frame will now appear in the live Preview Product and on your storefront
+<Tabs>
+  <Tab title="Link a 2D Frame">
+    1. Open your Artwork or Upload Component and select the **Frames** option.
+    2. For each frame option value:
+       - Set the **Main** image to the generated full frame.
+       - Set the **Thumb** image to the generated icon or any suitable thumbnail (**50 × 50 px** or **100 × 100 px** — displayed on the storefront).
+
+    ![2D Frame linking — Main and Thumb image columns in Option Values](/images/frame/frame-2d-link-main-thumb.png)
+
+    3. Click the **edit icon** on the value to enter the **Frame Width** (for 2D frames, only Frame Width is needed).
+    4. Preview on your storefront to confirm the frame and thumbnail swatches display as expected.
+
+    ![2D Frame storefront preview — framed artwork with thumbnail swatches](/images/frame/frame-2d-link-storefront.png)
+  </Tab>
+
+  <Tab title="Link a 3D Frame">
+    1. Open your Artwork or Upload Component and select the **Frames** option.
+    2. Click the **edit icon** next to the frame value you want to attach a 3D profile to.
+
+    ![3D Frame linking — Edit button highlighted on frame option value](/images/frame/frame-3d-link-edit.png)
+
+    3. Click **Choose** next to **Select 3D Frame Profile**, select the corresponding profile, and click **Done**.
+
+    ![Select Frame Profile modal — choose 3D profile and click Done](/images/frame/frame-3d-link-profile.png)
+
+    4. Enter the required 3D dimension fields: **Frame Width**, **Frame Depth**, **Rabbet Depth**, and **Rabbet Width**, then click **Save**.
+
+    ![3D Frame dimensions — Frame Profile Width, Frame Profile Depth, Frame Rabbet Depth, and Frame Rabbet Width](/images/frame/frame-3d-link-dimensions.png)
+  </Tab>
+</Tabs>
 
 ---
 

@@ -6,13 +6,13 @@ description: "Install and enable LIVEVUE on your Shopify store in 8 simple steps
 ## Who is this guide for?
 
 <CardGroup cols={3}>
-  <Card title="Artists & Photographers" icon="image">
+  <Card title="Artists & Photographers - Merchants" icon="image">
     Sell your own artwork or photography with interactive frame and mat options for customers.
   </Card>
-  <Card title="Custom Framers" icon="frame">
+  <Card title="Custom Framers - Merchants" icon="frame">
     Let customers upload their own photos and visualise them inside your frames before buying.
   </Card>
-  <Card title="New Employees" icon="user">
+  <Card title="New Employees - Merchant's Employees" icon="user">
     Use this guide to understand the full onboarding flow before supporting customers.
   </Card>
 </CardGroup>
@@ -40,26 +40,28 @@ Make sure you have the following ready before starting:
   <Step title="Open LIVEARf in Shopify">
     Once installed, open the LIVEARf app from your Shopify admin. Go to **Apps → LIVEARf - Art Framing** in the left sidebar.
 
-    You will land on the LIVEARf Dashboard showing your Theme Block Status and quick-start options.
+    You will land on the **Welcome To LIVEARf** onboarding screen (Step 1 of 8).
 
-    ![LIVEARf Dashboard in Shopify Admin](/images/setup/setup-dashboard.png)
+    ![Welcome to LIVEARf — Step 1 of 8 with Next button highlighted](/images/setup/step-1-welcome.png)
 
     <Tip>
-      Notice the left sidebar shows all sections you will use: **Templates**, **Components**, **Frame Generator**, **Settings**, and **Pricing Plans**. You will work through most of these as you set up your store.
+      Notice the left sidebar shows all sections you will use: **Templates**, **Components**, **Frame Generator**, and **Settings**. You will work through most of these as you set up your store.
     </Tip>
 
-    Click **Next** on the welcome screen to begin.
+    Click **Next** on the welcome screen to begin the initial app configuration process.
   </Step>
 
   <Step title="Accept Terms & Generate Sample Data">
     The next screen shows the Terms and Conditions. LIVEVUE will create temporary sample data in your store — this lets you preview the full experience without touching any of your real products.
 
     Sample items that will be created:
-    - Sample images on file
+    - Sample images in Content/Files
     - A Sample Preview Product (unlisted — invisible to customers)
-    - Sample Collections
+    - Sample Shopify Collection
 
-    Check **I Agree** and click **Create**. Once it completes, click **Next**.
+    ![Terms and conditions — check I Agree, click Create, then click Next](/images/setup/step-2-terms.png)
+
+    Check **I Agree** and click **Create** to generate the sample data and preview products. Once it completes, click **Next**.
 
     <Warning>
       The sample product is unlisted and will never appear in your live store. It exists only so you can test the visualisation during setup.
@@ -67,7 +69,9 @@ Make sure you have the following ready before starting:
   </Step>
 
   <Step title="Select Your Business Role">
-    Choose the role that best describes your business. This determines which default component and options get pre-loaded for you.
+    Choose the role that best represents your business. This determines which default component and options get pre-loaded for you.
+
+    ![Select Your Business Role — Artist / Seller, Framer / Seller, Photographer / Seller](/images/setup/step-3-role.png)
 
     | Role | Best for |
     |---|---|
@@ -75,7 +79,7 @@ Make sure you have the following ready before starting:
     | **Framer / Seller** | Custom picture framing services |
     | **Photographer / Seller** | Selling digital photography or photo prints |
 
-    Select your role, click **Save**, then click **Next**.
+    Select your role, click **Save**, then click **Next** to proceed.
 
     <Info>
       Not sure which to pick? Artists and Photographers should choose the **Artwork Component** path. Framers and print-on-demand businesses should choose **Upload Component**. You can always create both types of components later.
@@ -83,19 +87,19 @@ Make sure you have the following ready before starting:
   </Step>
 
   <Step title="Review the Visualisation Reference Video">
-    A reference video is shown at this step. It demonstrates exactly what your customers will see — how the frame, mat, and size options update the artwork preview in real time.
+    Review the provided reference video to understand the visualisation options available to your customers — how frame, mat, and size options update the artwork preview in real time.
 
-    Watch the full video before moving on. It gives you a clear picture of the end result you are building toward.
+    ![Reference video — Step 4 of 8 with Next button highlighted](/images/setup/step-4-video.png)
 
-    Click **Next** after watching.
+    After reviewing the video, click **Next**.
   </Step>
 
   <Step title="Create a Sample Component">
-    This is where you choose your component type. You will be taken to the **Templates** screen.
+    This is where you choose your component type. You will be taken to the **Components Templates** screen.
 
-    ![Templates screen — choose Upload Component or Artwork Component](/images/setup/setup-templates.jpg)
+    ![Templates screen — choose Artwork Component or Upload Component and click Use](/images/setup/step-5-templates.png)
 
-    Select based on your role:
+    Select the appropriate component based on your business type:
 
     | Component | Choose if you are... |
     |---|---|
@@ -104,7 +108,9 @@ Make sure you have the following ready before starting:
 
     Click **Preview** first to see the customer-facing experience, then click **Use** to select it.
 
-    A popup will appear with auto-generated sample frame and mat options. Click **Save** to confirm.
+    A configuration screen will display automatically generated sample frame and mat options. Click **Save** in the top-right corner to confirm the component creation.
+
+    ![Sample Component configuration — click Save in the top-right corner](/images/setup/step-5-save-component.png)
 
     <Tip>
       This sample component is just for testing during setup. You will build your real custom component after completing these steps.
@@ -114,20 +120,39 @@ Make sure you have the following ready before starting:
   <Step title="Create & Enable the LIVEVUE Template">
     A template is what connects LIVEVUE to your Shopify product pages. Without an enabled template, customers will not see the visualisation on your store.
 
-    1. Click **Create** — your LIVEVUE template generates automatically
-    2. Click **Enable** to activate it
-    3. A Shopify window opens — click **Save** in the top-right corner
-    4. You will see the template listed with an **Enabled** status
+    1. Click **Create** to generate the LIVEVUE template
+
+    ![Create LIVEVUE Template — click Create](/images/setup/step-6-create-template.png)
+
+    2. Once created, click **Enable** to activate the LIVEVUE block
+
+    ![Enable LIVEVUE Block — click Enable](/images/setup/step-6-enable-block.png)
+
+    3. A Shopify Theme Editor window opens with `LIVEARf-LIVEVUE-SPA` added — click **Save** in the top-right corner to finalize the template status
+
+    ![Shopify Theme Editor — click Save in the top-right corner](/images/setup/step-6-theme-save.png)
+
+    4. Return to the setup screen — both **Create LIVEVUE Template** and **Enable LIVEVUE Block** will show green **Created** and **Enabled** badges, then click **Next**
+
+    ![LIVEVUE Template Created and Enabled — click Next](/images/setup/step-6-enabled.png)
 
     <Check>
-      If the template shows Enabled status, this step is complete.
+      If both statuses show Created and Enabled, this step is complete.
     </Check>
   </Step>
 
-  <Step title="Link the Template to a Product">
+  <Step title="Link the Template and Preview">
     Now connect your template to an actual product so you can preview the full experience.
 
-    Use the **Switch Template** feature to assign your LIVEVUE template to a product. Then click **Preview Product** to verify everything is working.
+    1. Click **Switch Template** to link the created component to a product
+
+    ![Step 7 — Switch Template and Preview Product buttons](/images/setup/step-7-switch-template.png)
+
+    2. In the **Theme template** dropdown, select **`livevue-template`**
+
+    ![Theme template dropdown — select livevue-template](/images/setup/step-7-select-template.png)
+
+    3. Click **Preview Product** to verify the visualisation and confirm the setup is working as expected
 
     You should see the product page update in real time as you change size, frame, and mat selections — this is exactly what your customers will experience.
 
@@ -137,7 +162,9 @@ Make sure you have the following ready before starting:
   </Step>
 
   <Step title="Setup Complete">
-    LIVEVUE is now enabled and connected to your store. 🎉
+    LIVEVUE is now enabled and ready for use! Click **Go to Dashboard** to start exploring LIVEARf.
+
+    ![Setup Complete — Ready to Start with Go to Dashboard button](/images/setup/step-8-complete.png)
 
     From here you can:
     - Build your own custom components tailored to your specific products
