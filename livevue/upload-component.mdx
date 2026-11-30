@@ -124,11 +124,11 @@ The Upload Component is configured **exactly the same way** as the Artwork Compo
   <Accordion title="Mat Size & Colour">
     Configure single or double mat spacing, mat styles, and mat colour swatches.
 
-    → [See Mat Size & Colour](/livevue/artwork-component#mat-size--colour)
+    → [See Mat Size & Colour](/livevue/artwork-component#mat-size-&-colour)
   </Accordion>
 
   <Accordion title="Pricing">
-    All eight pricing methods — Fixed, Surface Area, Perimeter, and Linear Unit across Standard and Predefined — are available here.
+    All six Pricing Engine methods — Fixed Price and Unit Price (Linear Unit, Linear Max, Perimeter, Surface Area) across Any Size, Exact Size, and Range Size — are available here.
 
     → [See Pricing](/livevue/artwork-component#pricing)
   </Accordion>
@@ -136,7 +136,7 @@ The Upload Component is configured **exactly the same way** as the Artwork Compo
   <Accordion title="Advanced Configuration — Conditional Rules">
     Use WHEN / THEN rules to show, hide, or strikeout options based on customer selections.
 
-    → [See Conditional Rules](/livevue/artwork-component#advanced-config--rules)
+    → [See Conditional Rules](/livevue/artwork-component#conditional-rules)
   </Accordion>
 </AccordionGroup>
 
@@ -150,8 +150,6 @@ The Upload Component is configured **exactly the same way** as the Artwork Compo
   </Step>
   <Step title="Open the Link panel">
     Click **Link** in the top-right corner of the configuration screen.
-
-    {/* [ gap — screenshot of the Link panel showing the three linking options ] */}
   </Step>
   <Step title="Choose how to apply it">
     | Option | What it does |
@@ -161,6 +159,12 @@ The Upload Component is configured **exactly the same way** as the Artwork Compo
     | **All Products (LIVEVUE Template Enabled)** | Every product already using a LIVEVUE template |
 
     Click **Link** to confirm.
+
+    ![Component Link panel — Selected Collections, Selected Products, and All Products (livevue-template Enabled)](/images/upload/upload-link.png)
+
+    <Note>
+      Ensure that each product is linked to its corresponding component and has the **`livevue-template`** theme template enabled.
+    </Note>
   </Step>
   <Step title="Verify">
     Go to **LIVEARf → Components**. Your component shows the number of linked products with a status of **Active**.
@@ -171,17 +175,15 @@ The Upload Component is configured **exactly the same way** as the Artwork Compo
 
 ## Tips for Upload Component Merchants
 
+![Shopify product setup — placeholder image, Size variants, and livevue-template selected](/images/upload/upload-product-setup.png)
+
 <Tip>
-  Set a high-quality placeholder image that showcases your best frame. Customers who browse before uploading convert better when the page already looks great.
+  Set an attractive placeholder image, configure conditional rules where applicable, and create your Shopify product with the available size variants using `livevue-template` linked to your Upload Component.
 </Tip>
 
 <Tip>
-  Use conditional rules to hide frame styles that don't suit certain sizes. This reduces confusion and prevents mismatched orders.
+  When two or more images are uploaded for an upload product in Shopify, the first image is used for search / Collections and the second is displayed on the buyer-facing product page; if only one image is uploaded, it is used for both.
 </Tip>
-
-<Warning>
-  If an order comes through without a customer image attached, follow up immediately via the order notes in Shopify. Always check that the upload step completed before fulfilling.
-</Warning>
 
 ---
 

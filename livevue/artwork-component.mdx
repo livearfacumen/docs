@@ -103,7 +103,7 @@ Click any option name in the list on the left to open its settings. Every option
 
 ### Step 2 — Option Type
 
-![Option Type dropdown — showing Swatch, Rectangle, Radio Button, Number, Colour, Dropdown](/images/artwork/option-type-dropdown.png)
+![Option Type dropdown — showing Swatch, Rectangle, Radio Button, Number, Colour, Dropdown, Dropdown Group, Dropdown Swatch](/images/artwork/option-type-dropdown.png)
 
 | Type | Best used for |
 | --- | --- |
@@ -113,6 +113,12 @@ Click any option name in the list on the left to open its settings. Every option
 | **Dropdown** | Long lists of choices |
 | **Number** | Custom numeric input (width, height) |
 | **Colour** | Colour picker for mat colours |
+| **Dropdown Group** | Categorised dropdown choices grouped under headings (e.g. paper brands) |
+| **Dropdown Swatch** | Long lists of choices with thumbnail images |
+
+![Dropdown Group configuration — Option type set to Dropdown Group with grouped Option Values](/images/artwork/dropdown-group-config.png)
+
+![Dropdown Group storefront preview — grouped dropdown choices shown to customers](/images/artwork/dropdown-group-preview.png)
 
 ---
 
@@ -150,7 +156,7 @@ Some sections unlock an **Action** dropdown that defines how each value renders 
 
 | Section | Available Actions |
 | --- | --- |
-| **Frame** | Standard Frame, Infinity Frame, Floater Frame |
+| **Frame** | Standard Frame (for framed prints), Floater Frame (for canvas floaters) |
 | **Canvas** | Classic Wrap, Mirror, Colour, Blur |
 | **Acrylic** | Spacers, Mount, Sandwich |
 | **Metal** | Print, Float Mount |
@@ -177,247 +183,237 @@ For each value you can:
 
 ---
 
-## Mat, Pricing & Advanced Configuration
+## Mat Size & Colour
 
-<Tabs>
-  <Tab title="Mat Size & Colour">
-    ### Mat Size
+### Mat Size
 
-    Controls the spacing between the artwork edge and the frame. Supports **single mat** and **double mat** configurations.
+Controls the spacing between the artwork edge and the frame. Supports **single mat** and **double mat** configurations.
 
-    ![Mat Size option — showing option name, Action dropdown, and values: 2 inch, 1 inch, No Mat](/images/artwork/mat-size-config.png)
+![Mat Size option — showing option name, Action dropdown, and values: 2 inch, 1 inch, No Mat](/images/artwork/mat-size-config.png)
 
-    ![Mat Size action dropdown — First Mat Size, First Mat Style, First Mat Colour, Second Mat Size, Second Mat Style, Second Mat Colour](/images/artwork/mat-size-actions.png)
+![Mat Size action dropdown — First Mat Size, First Mat Style, First Mat Colour, Second Mat Size, Second Mat Style, Second Mat Colour](/images/artwork/mat-size-actions.png)
 
-    | Sub-setting | Purpose |
-    | --- | --- |
-    | **First Mat Size** | Width of the primary mat border |
-    | **First Mat Style** | Visual style of the primary mat |
-    | **First Mat Colour** | Colour of the primary mat |
-    | **Second Mat Size** | Width of the secondary mat border |
-    | **Second Mat Style** | Visual style of the secondary mat |
-    | **Second Mat Colour** | Colour of the secondary mat |
+| Sub-setting | Purpose |
+| --- | --- |
+| **First Mat Size** | Width of the primary mat border |
+| **First Mat Style** | Visual style of the primary mat |
+| **First Mat Colour** | Colour of the primary mat |
+| **Second Mat Size** | Width of the secondary mat border |
+| **Second Mat Style** | Visual style of the secondary mat |
+| **Second Mat Colour** | Colour of the secondary mat |
 
-    <Tip>
-      For a single mat, configure First Mat only and set Second Mat values to zero — or hide them with a Conditional Rule.
-    </Tip>
+<Tip>
+  For a single mat, configure First Mat only and set Second Mat values to zero — or hide them with a Conditional Rule.
+</Tip>
 
-    Click the **edit icon** on any value to configure its price.
+Click the **edit icon** on any value to configure its price.
 
-    ---
+---
 
-    ### Mat Colour
+### Mat Colour
 
-    Controls the visual colour of the mat in the live preview.
+Controls the visual colour of the mat in the live preview.
 
-    ![Mat Colour option — Swatch type, Mat section, Black and White values configured](/images/artwork/mat-colour-config.png)
+![Mat Colour option — Swatch type, Mat section, Black and White values configured](/images/artwork/mat-colour-config.png)
 
-    - Uses the same six mat action sub-settings as Mat Size
-    - Supports all pricing methods
-    - Use the **image icon** on each value to upload a colour swatch
-    - Changes reflect immediately in the Preview Product panel
-  </Tab>
-  <Tab title="Pricing">
-    ### Pricing Methods
+- Uses the same six mat action sub-settings as Mat Size
+- Supports all pricing methods
+- Use the **image icon** on each value to upload a colour swatch
+- Changes reflect immediately in the Preview Product panel
 
-    Every option value can have a price attached. LIVEVUE supports eight methods across two categories.
+---
 
-    ![Price Type dropdown highlighted — option values with prices configured](/images/artwork/pricing-config.png)
+## Pricing
 
-    ![Standard Pricing dropdown — Fixed Price, Surface Area, Perimeter, Linear Unit](/images/artwork/standard-pricing.png)
+### Pricing Engine & Calculation Guide
 
-    **Standard Pricing** — calculates automatically based on actual artwork dimensions:
+When editing an option value's pricing, choose the **Pricing Classification Basis** (`Image Size` or `Overall Size`), then select a **Price Type** and **Calculation Type**:
 
-    | Method | How it calculates | Best for |
-    | --- | --- | --- |
-    | **Fixed Price** | Flat amount per selection | Frame styles, mat colours |
-    | **Surface Area** | Price × width × height | Canvas, metal, acrylic prints |
-    | **Perimeter** | Price × total edge length | Frame moulding per linear inch |
-    | **Linear Unit** | Price per unit of one dimension | Mat border width |
+![Pricing Classification Basis — Image Size vs Overall Size and edit icon](/images/artwork/pricing-classification-basis.png)
 
-    **Predefined Pricing** — you manually set a price for each size variant:
+![Price Type dropdown — Any Size, Exact Size, and Range Size options for Fixed and Unit Price](/images/artwork/pricing-price-type.png)
 
-    | Method | How it calculates | Best for |
-    | --- | --- | --- |
-    | **Fixed Price (Predefined)** | Different flat price per size | Irregular pricing per size |
-    | **Surface Area (Predefined)** | Surface area per size | Custom price per size |
-    | **Perimeter (Predefined)** | Perimeter per size | Size-dependent frame pricing |
-    | **Linear Unit (Predefined)** | Linear unit per size | Size-dependent mat pricing |
+![Calculation Type dropdown — Linear Unit (L+W), Linear Unit (Max), Perimeter (2L+2W), and Surface Area (L×W)](/images/artwork/pricing-calculation-type.png)
 
-    <Info>
-      Use **Standard** when your pricing follows a formula. Use **Predefined** when each size has its own specific price that doesn't follow a pattern.
-    </Info>
+1. **Any Size – Fixed Price:** A single fixed price is applied regardless of artwork size. *Example: Fixed Price = \$50.*
+2. **Any Size – Unit Price:** Price is calculated using the selected calculation type and unit rate. *Example inputs: Length = 20 in, Width = 30 in, Unit Rate = \$2:*
+   - **Linear Unit (`L + W`):** `(20 + 30) × $2 = $100`
+   - **Linear Max (`Max(L, W)`):** `30 × $2 = $60`
+   - **Perimeter (`2L + 2W`):** `((2 × 20) + (2 × 30)) × $2 = $200`
+   - **Surface Area (`L × W`):** `600 × ($2 / 144) = $8.333` *(sq. ft. to sq. in. conversion is automatic)*
+3. **Exact Size – Fixed Price:** A fixed price is applied only when the artwork matches a specific configured size. *Example: Configured Size `20×30`, Fixed Price = \$75 → Final Price = \$75.*
+4. **Exact Size – Unit Price:** The artwork size must exactly match the configured size before pricing is calculated using the selected calculation type and unit rate. *Configured Size: `20×30`, Unit Rate: `$2`:*
+   - **Linear Unit (`L + W`):** `50 × $2 = $100`
+   - **Linear Max (`Max(L, W)`):** `30 × $2 = $60`
+   - **Perimeter (`2L + 2W`):** `100 × $2 = $200`
+   - **Surface Area (`L × W`):** `600 × ($2 / 144) = $8.333` *(sq. ft. to sq. in. conversion is automatic)*
+   - *Note: These calculations apply only when the artwork size exactly matches `20×30` inches.*
+5. **Range Size – Fixed Price:** A fixed price is applied when `Max(L, W)` falls within a configured range. *Example: `0–20 = $50`, `21–50 = $100`; for `20×30`, Linear Max = 30 → Final Price = \$100.*
+6. **Range Size – Unit Price:** Selects the unit rate based on where the calculated size value falls (`0–200 = $2/unit`, `201–700 = $5/unit`):
+   - **Linear Unit = 50** (in `0–100`) → `50 × $2 = $100`
+   - **Linear Max = 30** (in `0–50`) → `30 × $2 = $60`
+   - **Perimeter = 100** (in `0–200`) → `100 × $2 = $200`
+   - **Surface Area = 600** (in `201–700`) → `600 × ($5 / 144) = $20.83`
 
-    ---
+---
 
-    ### Tooltip and Description
+## Advanced Config — Rules
 
-    All pricing methods support two optional customer-facing fields:
+### Conditional Rules
 
-    | Field | Where it appears | Purpose |
-    | --- | --- | --- |
-    | **Tooltip** | On hover over the option label | Short note, e.g. "Price varies by size" |
-    | **Description** | Below the option on the product page | Longer explanation of what is included |
+The Advanced Configuration section allows you to define conditional rules that dynamically control option visibility and behavior based on customer selections.
 
-    {/* [ gap — screenshot of Tooltip and Description fields ] */}
-  </Tab>
-  <Tab title="Advanced Config — Rules">
-    ### What are Conditional Rules?
+![Conditional Rules panel — WHEN / IS / THEN rule builder in the Advanced Configuration tab](/images/artwork/conditional-rules.png)
 
-    Conditional Rules automatically **show, hide, or disable options** based on what a customer has already selected. They keep your product page clean and prevent invalid combinations.
+### Accessing Advanced Configuration
 
-    ![Conditional Rules panel — WHEN / IS / THEN rule builder in the Advanced Configuration tab](/images/artwork/conditional-rules.png)
+1. Open the **Advanced Configuration** tab.
+2. Expand the **Conditional Rules** section.
+3. Click **Add New Rule**.
 
-    ### How to access
+---
 
-    1. Click the **Advanced Configuration** tab
-    2. Expand **Conditional Rules**
-    3. Click **Add New Rule**
+### Understanding Rule Structure
 
-    ---
+Each rule follows a simple IF–THEN logic:
 
-    ### Rule structure
+- **WHEN** – Defines the condition
+- **IS** – Defines how the condition is evaluated
+- **THEN** – Defines the action to apply
 
-    ```text
-    WHEN  [Option]  [Condition]  [Value]
-    THEN  [Action]  [Target Option]  [Target Values]
-    ```
+| Part | What you set | Options |
+| --- | --- | --- |
+| **Select Option** (WHEN) | Which option triggers the rule | Frames, Mat Size, Mat Colour, Custom Options |
+| **Select Condition** (IS) | How the condition is evaluated | Equals to, Not equals to, Greater than, Less than, Includes |
+| **Select Value** | What value triggers it | Any, or specific values (for example: Gold, White, Wood, Black) |
+| **Select Action** (THEN) | What action is applied | Show, Hide, StrikeOut, Map |
+| **Select Target Option** | Which option is affected | Frames, Mat Colour, Custom Options |
+| **Select Target Values (Optional)** | Which values are affected | Apply to All, or select specific values |
 
-    | Part | What you set | Options |
-    | --- | --- | --- |
-    | **WHEN Option** | Which option triggers the rule | Frames, Mat Size, Mat Colour, any custom option |
-    | **Condition** | How to evaluate it | Equals to, Not equals to, Greater than, Less than |
-    | **Value** | What value triggers it | Any, or specific values |
-    | **THEN Action** | What happens | Show, Hide, StrikeOut |
-    | **Target** | Which option is affected | Any option in the component |
-    | **Target Values** | Which values are affected | All, or specific values |
+---
 
-    ---
+### Example Rule Scenarios
 
-    ### The 3 actions
+<AccordionGroup>
+  <Accordion title="Example 1 — Show and Equals to">
+    When **Mat Size** equals `2 inch` → **Show** all mat colours.
 
-    {/* [ gap — screenshot showing Show / Hide / StrikeOut visually on the product page ] */}
+    ![Show rule example — show Mat Colour when Mat Size equals 1 inch or 2 inch](/images/artwork/rules-show.png)
+  </Accordion>
 
-    | Action | What it does | When to use |
-    | --- | --- | --- |
-    | **Show** | Makes a hidden option or value visible | Reveal options only when relevant |
-    | **Hide** | Removes an option or value from the page entirely | Remove irrelevant combinations |
-    | **StrikeOut** | Keeps value visible but crossed out and unselectable | Show it exists but is unavailable |
+  <Accordion title="Example 2 — Hide and Greater than">
+    When **Size** is greater than `12 inch` → **Hide** Stick Tape.
 
-    <Info>
-      To use Show rules effectively: first hide the option using the Hide toggle in Basic Configuration, then use a Show rule to reveal it only when needed.
-    </Info>
+    ![Hide rule example — hide EZ-Stick Tape when size, height, or width exceeds 12](/images/artwork/rules-hide.png)
+  </Accordion>
 
-    ---
+  <Accordion title="Example 3 — Includes option">
+    When **Size** includes `Limited` → **Hide / Show / Map** option.
 
-    ### Examples
+    Select the **Ignore Case** checkbox to enable case-insensitive matching. If the checkbox is not selected, the search is case-sensitive.
 
-    <AccordionGroup>
-      <Accordion title="Example 1 — Hide Mat Colour when Black frame is selected">
-        **Scenario:** Your Black frame looks best without a mat. Showing Mat Colour when Black is selected causes confusion.
+    ![Includes condition — match partial text with Ignore Cases enabled](/images/artwork/rules-includes.png)
+  </Accordion>
 
-        **Rule:**
+  <Accordion title="Example 4 — Map option">
+    You can map options by selecting **Map** in the **THEN** section.
 
-        ```text
-        WHEN  Frames  equals  Black
-        THEN  Hide  Mat Colour  (all values)
-        ```
+    The **Map** feature is especially useful when Shopify product options need to be matched with corresponding values in your product. For example, if a Shopify product uses sizes `A0` to `A5`, you can map those values to their equivalent `mm`, `cm`, or `inch` dimensions in your product.
 
-        **Result:** The Mat Colour selector disappears as soon as a customer selects Black. It reappears if they switch to another frame.
+    To do this, create an option called **Size** and map the Shopify size values to the corresponding LIVEARf option values. Once mapped, you can hide this option on the front end to prevent the size information from being displayed multiple times.
 
-        {/* [ gap — screenshot: Mat Colour hidden with Black frame selected ] */}
-      </Accordion>
+    ![Map action — map Shopify size A1 to 841×594 and hide duplicate option](/images/artwork/rules-map.png)
+  </Accordion>
+</AccordionGroup>
 
-      <Accordion title="Example 2 — StrikeOut unavailable frames for large sizes">
-        **Scenario:** Your Floater Frame is only available up to 20×20. For larger sizes, you want to show it exists but prevent selection.
+<Info>
+  Please set only one rule with either **Hide** or **Show** for one condition. Use the **AND / OR** operator to avoid multiple rules for single conditions.
+</Info>
 
-        **Rule:**
+![OR operator — combine multiple conditions in a single rule](/images/artwork/rules-or-operator.png)
 
-        ```text
-        WHEN  Size  greater than  20×20
-        THEN  StrikeOut  Frames  (Floater Frame only)
-        ```
+---
 
-        **Result:** On sizes 30×30 and above, the Floater Frame swatch shows with a strikethrough. Customers understand it is unavailable without needing to contact support.
+### Managing, Syncing, and Testing Rules
 
-        {/* [ gap — screenshot: Floater Frame struck out on large size ] */}
-      </Accordion>
+- Duplicate rules for reuse
+- Delete unwanted rules
+- Add multiple conditions using operators (**AND / OR**)
+- Rules are applied in the order they are listed
+- Use the **Preview Product** panel to test rule behavior and verify that options show, hide, or disable correctly
 
-      <Accordion title="Example 3 — Show only matching frames for 2 inch mat">
-        **Scenario:** Gold and White frames are the only ones that look right with a 2 inch mat. You want to hide all others when that mat size is chosen.
+---
 
-        **Rule:**
+### Explanation Configurations
 
-        ```text
-        WHEN  Mat Size  equals  2 inch
-        THEN  Show  Frames  (Gold, White only)
-        ```
+You can add an **Info** button to provide additional details about a specific option. Configure the button by setting its name, setting an icon, and providing the CDN link for the information content. When a user clicks the Info button, a pop-up appears displaying the relevant explanatory information.
 
-        **Result:** Selecting 2 inch mat shows only Gold and White frames. All others are hidden, simplifying the decision and avoiding mismatched orders.
+![Explanation Configurations in Advanced Configuration](/images/artwork/explanation-config-admin.png)
 
-        {/* [ gap — screenshot: only Gold and White frames visible with 2 inch mat ] */}
-      </Accordion>
+![Explanation Popup displayed on the storefront](/images/artwork/explanation-config-popup.png)
 
-      <Accordion title="Example 4 — Hide Second Mat options when No Mat is selected">
-        **Scenario:** When a customer selects No Mat, Second Mat Size and Mat Colour are irrelevant and clutter the page.
+---
 
-        **Rule 1:**
+### Option Inline Pricing
 
-        ```text
-        WHEN  Mat Size  equals  No Mat
-        THEN  Hide  Mat Colour  (all values)
-        ```
+If you want to display pricing on the frontend for a specific option, set **Inline Pricing** to **Yes**.
 
-        **Rule 2:**
+![Option Inline Pricing set to Yes](/images/artwork/option-inline-pricing.png)
 
-        ```text
-        WHEN  Mat Size  equals  No Mat
-        THEN  Hide  Second Mat Size  (all values)
-        ```
+---
 
-        **Result:** Selecting No Mat removes all mat-related options instantly, giving customers a much cleaner page.
+### Option Shape
 
-        {/* [ gap — screenshot: clean page with No Mat selected ] */}
-      </Accordion>
+You can customize the icon shape for your options as needed. By default it will be square shaped.
 
-      <Accordion title="Example 5 — Show canvas wrap options only when Canvas is selected">
-        **Scenario:** Wrap Style options only apply to canvas prints. Showing them on framed products creates confusion.
+![Option Shape selector in Advanced Configuration](/images/artwork/option-shape.png)
 
-        **Rule:**
+<Note>
+  Advanced Configurations are applied at the option level.
+</Note>
 
-        ```text
-        WHEN  Frames  equals  Canvas
-        THEN  Show  Wrap Style  (all values)
-        ```
+---
 
-        **Result:** Wrap Style only appears when the customer selects Canvas, keeping all framed product pages clean.
+## Additional Features
 
-        {/* [ gap — screenshot: Wrap Style visible only when Canvas selected ] */}
-      </Accordion>
-    </AccordionGroup>
+### Additional Features (Option Value Level)
 
-    ---
+#### Tooltip and Description
 
-    ### Managing rules
+All pricing methods support two optional customer-facing fields at the option value level:
 
-    <Info>
-      Rules run top to bottom. If two rules conflict, the lower one wins. Drag to reorder.
-    </Info>
+| Field | Where it appears | Purpose |
+| --- | --- | --- |
+| **Tooltip** | On hover over the option label | Short note, e.g. "Clear 2 mm glass" |
+| **Description** | Below the option on the product page | Longer explanation of what is included |
 
-    | Task | How |
-    | --- | --- |
-    | Reorder | Drag the rule row up or down |
-    | Duplicate | Click the duplicate icon to copy a rule |
-    | Delete | Click the delete icon |
-    | Multiple conditions | Use the Operator field (AND / OR) |
-    | Apply changes | Click **Sync** after every edit |
-    | Test | Use the Preview Product panel before saving |
+![Tooltip and Description fields in LIVEARf admin](/images/artwork/tooltip-description-admin.png)
 
-    <Warning>
-      Always test rules in the Preview Product panel first. Rules only go live once the component is saved and linked to a product.
-    </Warning>
-  </Tab>
-</Tabs>
+![Tooltip and Description displayed on the storefront product page](/images/artwork/tooltip-description-storefront.png)
+
+#### Hide Options (3 Levels)
+
+![Hide Options — top-right eye icon, Hide near Option Name, and Hide near Option Label](/images/artwork/hide-options-levels.png)
+
+- **Top-right eye icon:** Hides the entire option from buyers (useful for hidden charges such as labour, margin, or discount).
+- **Hide checkbox near Option Label:** Hides the option label on the buyer's side.
+- **Hide checkbox near Option Name:** Hides the option properties on the cart and checkout pages.
+
+<Warning>
+  You can edit the **Option Label** anytime, but do not change the **Option Name** — it is referenced in code.
+</Warning>
+
+#### Fulfillment Unique ID
+
+Assign a unique ID to each option value so selected values are easier to identify and process during order fulfillment.
+
+![Fulfillment Unique ID field in option value settings](/images/artwork/fulfillment-unique-id.png)
+
+#### Auto-fix Orientation
+
+Enable the **Auto-fix orientation** checkbox when a single size entry applies across multiple orientations (for example, using a `9×12` size option for both portrait and landscape artworks). LIVEVUE will automatically adjust the artwork orientation on the storefront to match each product.
+
+![Auto-fix orientation checkbox — Shopify Option Size with Auto-fix orientation highlighted](/images/artwork/Auto-fix-orientation.png)
 
 ---
 
@@ -458,11 +454,39 @@ Click **Save** in the top-right corner when everything looks correct.
     | **All Products (LIVEVUE Template Enabled)** | Every product already using a LIVEVUE template |
 
     Click **Link** to confirm.
+
+    ![Component Link panel — Selected Collections, Selected Products, and All Products (livevue-template Enabled)](/images/upload/upload-link.png)
+
+    <Note>
+      Ensure that each product is linked to its corresponding component and has the **`livevue-template`** theme template enabled.
+    </Note>
   </Step>
   <Step title="Verify">
     Go to **LIVEARf → Components**. Your component shows the number of linked products with a status of **Active**.
   </Step>
 </Steps>
+
+---
+
+## Enable Frame, Room, Gallery, 3D View, AR View
+
+To choose which visualization views appear on your storefront product pages:
+
+1. In Shopify admin, go to **Online Store** and click **Edit theme**.
+
+![Online Store — click Edit theme](/images/artwork/enable-views-theme.png)
+
+2. Open the page selector at the top and select **Products**.
+
+![Theme Editor — select Products](/images/artwork/enable-views-products.png)
+
+3. Select **`livevue-template`**.
+
+![Products — select livevue-template](/images/artwork/enable-views-template.png)
+
+4. In the App Sections panel, select **`LIVEARF-LIVEVUE-SPA`**, toggle the views you want to display (**Frame View**, **Room View**, **Gallery View**, **3D View**, **AR View**), and click **Save**.
+
+![LIVEARF-LIVEVUE-SPA — toggle views and click Save](/images/artwork/enable-views-spa-toggles.png)
 
 ---
 
